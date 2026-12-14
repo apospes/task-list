@@ -1,4 +1,4 @@
-# <Task List>
+# Task List
 
 Laravel project Task List, built while following the Udemy course "Laravel & PHP Mastery: Build 5 Real-World Projects".
 It runs entirely in Docker (PHP 8.3, nginx, MySQL 8.4, Mailpit), so you do not
